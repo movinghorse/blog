@@ -1,0 +1,14 @@
+package-lock.json
+  h_473cc2861bc570 279-281,395-397,403,411-414,439-441,599-601,808-810,816-817,932-934,999-1001,1989-2001,2219-2221,2240-2242,2248,2253-2272,2282-2284,3112-3114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "433833bf452681dec3a5e1d9131f7aef608ae656",
+  "prompts": {},
+  "humans": {
+    "h_473cc2861bc570": {
+      "author": "yexingjun3 <yexingjun3@jd.com>"
+    }
+  }
+}
