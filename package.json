@@ -27,5 +27,13 @@
   },
   "devDependencies": {
     "hexo-cli": "^4.3.2"
+  },
+  "overrides": {
+    "hexo-renderer-stylus": {
+      "stylus": {
+        ".": "0.64.0",
+        "glob": "14.0.8"
+      }
+    }
   }
 }
