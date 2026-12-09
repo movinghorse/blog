@@ -134,7 +134,10 @@ img {
   grid-template-columns: 126px minmax(0, 1fr);
   gap: 34px;
   padding: 26px 0;
-  border-bottom: 1px solid var(--line);
+}
+
+.post-row + .post-row {
+  border-top: 1px solid var(--line);
 }
 
 .post-row time,
@@ -349,9 +352,7 @@ img {
   grid-template-columns: 1fr 1fr;
   gap: 16px;
   max-width: var(--measure);
-  margin-top: 34px;
-  padding-top: 22px;
-  border-top: 1px solid var(--line);
+  padding-bottom: 24px;
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.86rem;
 }
