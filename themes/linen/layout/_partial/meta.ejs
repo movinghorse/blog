@@ -2,7 +2,9 @@
   <div class="article-meta">
     <% if (post.categories && post.categories.length){ %>
       <% post.categories.each(function(category){ %>
-        <a href="<%- url_for(category.path) %>"><%= category.name %></a>
+        <a class="article-category" href="<%- url_for(category.path) %>">
+          <span class="article-category-label"><%= __('category') %></span><%= category.name %>
+        </a>
       <% }); %>
     <% } %>
     <% if (post.tags && post.tags.length){ %>
