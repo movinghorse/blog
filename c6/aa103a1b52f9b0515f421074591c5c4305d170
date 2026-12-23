@@ -15,6 +15,7 @@ themes/linen/layout/index.ejs
 themes/linen/source/css/style.css
   s_3709bd04a706d1::t_967f11b18e47c0 2-16,19,21-28,31-40,42,44-46,48-66,68-73,75-88,90-93,96-112,114,116-117,118-119,121,123-126,128-132,134-147,158,160,349,365-370,372-383
   s_3709bd04a706d1::t_534cd01c9823bc 89,122,371
+  s_3709bd04a706d1::t_b99756e39c1e3b 120,180,182
 themes/linen/layout/_partial/article.ejs
   s_3709bd04a706d1::t_5584e7c1b17a53 13
 ---
