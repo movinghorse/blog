@@ -1,14 +1,16 @@
 <article class="post-row">
-  <%
-  var excerptSource = post.excerpt || post.content || '';
-  var excerpt = strip_html(excerptSource).replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
-  if (excerpt.length > 150) excerpt = excerpt.substring(0, 150) + '...';
-  %>
-  <time datetime="<%= post.date.toDate().toISOString() %>"><%= post.date.format(config.date_format) %></time>
+  <time datetime="<%= post.date.toDate().toISOString() %>"><%= post.date.format('YYYY.MM.DD') %></time>
   <div>
     <h2><a href="<%- url_for(post.path) %>"><%= post.title || 'Untitled' %></a></h2>
-    <% if (excerpt){ %>
-      <div class="post-excerpt"><%= excerpt %></div>
-    <% } %>
+    <% if (typeof summary !== 'undefined' && summary) {
+      const prose = (post.excerpt || post.content || '')
+        .replace(/<(figure|pre|script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
+        .replace(/<\/(p|li|h[1-6])>/gi, ' ');
+      const excerpt = strip_html(prose.replace(/<br\b[^>]*>/gi, ' ')).replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+        .replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+      if (excerpt) { %>
+        <div class="post-excerpt"><%= truncate(excerpt, {length: 160, omission: '…'}) %></div>
+    <% } } %>
   </div>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
 </article>

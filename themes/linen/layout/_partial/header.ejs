@@ -1,11 +1,31 @@
 <header class="site-header">
-  <a class="brand" href="<%- url_for('/') %>" aria-label="<%= config.title %>">
-    <span class="brand-title"><%= config.title %></span>
-    <% if (config.subtitle){ %><span class="brand-subtitle"><%= config.subtitle %></span><% } %>
+  <a class="brand" href="<%- url_for('/') %>">
+    <img width="40" height="30" src="<%- url_for('/images/mark.svg') %>" alt="">
+    <%= config.title %>
   </a>
-  <nav class="site-nav" aria-label="Main navigation">
-    <% Object.keys(theme.menu || {}).forEach(function(name){ %>
-      <a href="<%- url_for(theme.menu[name] || '/') %>"><%= name %></a>
+  <nav class="site-nav" aria-label="主导航">
+    <% Object.keys(theme.menu || {}).forEach(function(name){
+      const path = theme.menu[name] || '/';
+      const active = path === '/' ? is_home() : page.path.startsWith(path);
+    %>
+      <a href="<%- url_for(path) %>" <%- active ? 'aria-current="page"' : '' %>><%= name %></a>
     <% }); %>
   </nav>
+  <button class="search-open" aria-label="搜索文章" aria-haspopup="dialog" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+    </svg>
+  </button>
 </header>
+<dialog aria-label="搜索文章">
+  <form method="dialog">
+    <input type="search" autofocus placeholder="搜索文章标题" aria-label="搜索文章标题">
+    <button aria-label="关闭搜索">×</button>
+  </form>
+  <div class="results">
+    <% site.posts.sort('date', -1).each(function(post){ %>
+      <a href="<%- url_for(post.path) %>"><%= post.title %></a>
+    <% }); %>
+    <p hidden>没有找到相关文章</p>
+  </div>
+</dialog>

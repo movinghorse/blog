@@ -1,12 +1,21 @@
 <section class="home-intro">
-  <p class="eyebrow"><%= config.subtitle || config.title %></p>
-  <h1><%= config.description || config.title %></h1>
+  <h1><%= config.subtitle || config.title %></h1>
+  <p>写代码，读书，记录所思所想。</p>
 </section>
-
-<section class="post-list" aria-label="Posts">
+<div class="list-head">
+  <h2><%= page.current > 1 ? '往期文章' : '最新文章' %></h2>
+  <div class="views" role="group" aria-label="文章显示方式" hidden>
+    <button value="full" aria-label="显示摘要" aria-pressed="true">
+      <svg viewBox="0 0 20 20"><path d="M1 3h18M1 7h12M1 13h18M1 17h12"/></svg>
+    </button>
+    <button value="compact" aria-label="仅显示标题和日期" aria-pressed="false">
+      <svg viewBox="0 0 20 20"><path d="M1 4h3m3 0h12M1 10h3m3 0h12M1 16h3m3 0h12"/></svg>
+    </button>
+  </div>
+</div>
+<section class="post-list" aria-label="文章">
   <% page.posts.each(function(post){ %>
-    <%- partial('_partial/post_list_item', {post: post}) %>
+    <%- partial('_partial/post_list_item', {post: post, summary: true}) %>
   <% }); %>
 </section>
-
 <%- partial('_partial/pagination') %>

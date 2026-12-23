@@ -10,7 +10,7 @@
     <% } %>
   </header>
   <div class="article-body">
-    <%- post.content %>
+    <%- pageLayout ? post.content.replace(/^\s*<h1\b[^>]*>[\s\S]*?<\/h1>/i, "") : post.content %>
   </div>
 </article>
 <% if (!pageLayout){ %>
