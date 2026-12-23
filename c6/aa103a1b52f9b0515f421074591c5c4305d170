@@ -1,0 +1,36 @@
+themes/linen/layout/_partial/header.ejs
+  s_3709bd04a706d1::t_5584e7c1b17a53 2-4,6-11,14-18,20-31
+themes/linen/layout/_partial/head.ejs
+  s_3709bd04a706d1::t_5584e7c1b17a53 37-38
+themes/linen/source/images/mark.svg
+  s_3709bd04a706d1::t_5584e7c1b17a53 1-4
+themes/linen/layout/_partial/post_list_item.ejs
+  s_3709bd04a706d1::t_5584e7c1b17a53 2,5-8,10-13,15
+  s_3709bd04a706d1::t_260bdb2fec6af7 9
+themes/linen/source/js/linen.js
+  s_3709bd04a706d1::t_260bdb2fec6af7 39-48
+  s_3709bd04a706d1::t_5584e7c1b17a53 1-38
+themes/linen/layout/index.ejs
+  s_3709bd04a706d1::t_5584e7c1b17a53 2-3,5-16,18
+themes/linen/source/css/style.css
+  s_3709bd04a706d1::t_967f11b18e47c0 2-16,19,21-28,31-40,42,44-46,48-66,68-73,75-88,90-93,96-112,114,116-117,118-119,121,123-126,128-132,134-147,158,160,349,365-370,372-383
+  s_3709bd04a706d1::t_534cd01c9823bc 89,122,371
+themes/linen/layout/_partial/article.ejs
+  s_3709bd04a706d1::t_5584e7c1b17a53 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c6aa103a1b52f9b0515f421074591c5c4305d170",
+  "prompts": {},
+  "sessions": {
+    "s_3709bd04a706d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1f7-900c-7100-94e6-db7f54587548",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "movinghorse <movinghorse@hotmail.com>"
+    }
+  }
+}
