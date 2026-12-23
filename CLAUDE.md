@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is a Hexo blog repository. The blog is deployed to GitHub Pages at https://www.yeahxj.com/.
+**Production URL** <https://www.yeahxj.com/>
+
+This Hexo blog is hosted on GitHub Pages. Use the production URL for public links and post-deployment checks.
 
 ## Common Commands
 
@@ -33,7 +35,6 @@ GitHub Actions workflow in `.github/workflows/pages.yml` handles CI/CD:
 - Installs dependencies with `npm ci`
 - Builds `./public`, uploads it as a GitHub Pages artifact, and deploys with `actions/deploy-pages`
 - Do not run `npm run deploy` manually for this project; pushing to `main` triggers deployment automatically.
-- Production URL: https://www.yeahxj.com/
 
 ## Architecture Notes
 
