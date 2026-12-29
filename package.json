@@ -34,6 +34,15 @@
         ".": "0.64.0",
         "glob": "14.0.8"
       }
+    },
+    "hexo-renderer-marked": {
+      "jsdom": "31.3.0"
+    },
+    "hexo-util": {
+      "htmlparser2": {
+        ".": "12.0.0",
+        "domutils": "4.1.2"
+      }
     }
   }
 }
